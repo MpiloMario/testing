@@ -1,0 +1,30 @@
+header{
+    background-color: maroon;
+    color:blanchedalmond;
+    text-align: center;
+    padding: 20px;
+}
+nav{
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    display: block;
+    color: mintcream;
+
+}
+li{
+    display: inline-block;
+    justify-content: center;
+    padding: 10px;
+}
+body{
+    margin: 0;
+    background-color: burlywood;
+}
+section{
+    text-align: center;
+    background-color: tomato;
+    border: 20px ;
+    border-radius: 10px;
+}
